@@ -38,5 +38,6 @@ namespace WebShopApp.Infrastructure.Data.Domain
         public decimal Discount { get; set; }
 
         public virtual IEnumerable<Order> Orders { get; set; } = new List<Order>();
+        public string ProductName { get; set; }
     }
 }

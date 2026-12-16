@@ -15,10 +15,5 @@ namespace WebShopApp.Core.Contracts
         List<Product> GetProductsByBrand(int brandId);
     }
 
-    public interface ICategoryService
-    {
-        List<Category> GetCategories();
-        Category GetCategoryById(int categoryId);
-        List<Product> GetProductsByCategory(int categoryId);
-    }
+   
 }
