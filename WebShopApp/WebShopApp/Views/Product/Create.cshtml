@@ -1,8 +1,11 @@
 ﻿@model WebShopApp.Models.Product.ProductCreateVM
+
 @{
     ViewData["Title"] = "Create";
 }
+
 <h1>Create</h1>
+
 <h4>ProductCreateVM</h4>
 <hr />
 <div class="row">
@@ -32,10 +35,7 @@
                     @foreach (var category in Model.Categories)
                     {
                         <option value="@category.Id">@category.Name</option>
-
-                        
-
-                                        }
+                    }
                 </select>
                 <span asp-validation-for="CategoryId" class="text-danger"></span>
             </div>
@@ -70,6 +70,7 @@
         </form>
     </div>
 </div>
+
 <div>
     <a asp-action="Index">Back to List</a>
 </div>
